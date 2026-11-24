@@ -1,0 +1,198 @@
+# Koddelta Catalog Feed and Tag for Pinterest
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koddelta Catalog Feed and Tag for Pinterest 0.2.3\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: koddelta-catalog-feed-and-tag-for-pinterest\n"
+
+#: includes/class-fatp-diagnostics.php:20 includes/class-fatp-diagnostics.php:21 includes/class-fatp-diagnostics.php:104
+msgid "Feed & Tag Status"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:31
+msgid "No image"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:32
+msgid "No price"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:33
+msgid "Not published"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:34
+msgid "Hidden from catalog"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:35
+msgid "Out of stock"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:36
+msgid "No variations"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:48
+msgid "Feed"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:52
+msgid "Not generated yet."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:53
+msgid "Last run"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:54
+msgid "Products in feed"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:55
+msgid "Feed URL"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:55
+msgid "Copy"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:57
+msgid "Not set"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:58
+msgid "Set (ID %s)"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:59
+msgid "Pinterest Tag"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:62
+msgid "Skipped products"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:64
+msgid "None."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:66
+msgid "Reason"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:66
+msgid "Count"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:73 includes/class-fatp-settings.php:127 includes/class-fatp-settings.php:131
+msgid "Conversions API"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:75 includes/class-fatp-settings.php:131
+msgid "Available in Pro."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:77
+msgid "No responses yet."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:79
+msgid "Time"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:79
+msgid "Order"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:79
+msgid "HTTP"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:79
+msgid "Attempt"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:79
+msgid "Response"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:107
+msgid "Generate now"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:108
+msgid "Generate new feed URL"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:123
+msgid "Not allowed."
+msgstr ""
+
+#: includes/class-fatp-settings.php:20 includes/class-fatp-settings.php:111
+msgid "Koddelta Catalog Feed and Tag for Pinterest"
+msgstr ""
+
+#: includes/class-fatp-settings.php:21
+msgid "Feed & Tag"
+msgstr ""
+
+#: includes/class-fatp-settings.php:116
+msgid "Pinterest Tag ID"
+msgstr ""
+
+#: includes/class-fatp-settings.php:117
+msgid "Catalog feed"
+msgstr ""
+
+#: includes/class-fatp-settings.php:117
+msgid "Generate the feed file"
+msgstr ""
+
+#: includes/class-fatp-settings.php:120
+msgid "Refresh"
+msgstr ""
+
+#: includes/class-fatp-settings.php:121
+msgid "Daily"
+msgstr ""
+
+#: includes/class-fatp-settings.php:121
+msgid "Hourly"
+msgstr ""
+
+#: includes/class-fatp-settings.php:123
+msgid "Out-of-stock products"
+msgstr ""
+
+#: includes/class-fatp-settings.php:123
+msgid "Include in feed"
+msgstr ""
+
+#: includes/class-fatp-settings.php:124
+msgid "Brand attribute slug"
+msgstr ""
+
+#: includes/class-fatp-settings.php:127
+msgid "Send server-side events"
+msgstr ""
+
+#: includes/class-fatp-settings.php:128
+msgid "Ad account ID"
+msgstr ""
+
+#: includes/class-fatp-settings.php:129
+msgid "Conversion token"
+msgstr ""
+
+#: includes/class-fatp-settings.php:129
+msgid "Leave empty to keep the saved token."
+msgstr ""
+
+#: koddelta-catalog-feed-and-tag-for-pinterest.php:59
+msgid "Koddelta Catalog Feed and Tag for Pinterest requires WooCommerce to be active."
+msgstr ""

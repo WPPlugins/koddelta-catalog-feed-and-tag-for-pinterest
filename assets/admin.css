@@ -1,0 +1,37 @@
+/* Feed & Tag for Pinterest yönetim arayüzü. Yalnız .fatp-wrap altında. */
+.fatp-wrap .fatp-hero { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 16px 0 0; padding: 20px 24px; background: #fff; border: 1px solid #dcdcde; border-bottom: 0; border-left: 4px solid #2271b1; }
+.fatp-wrap .fatp-hero-title { margin: 0; font-size: 22px; font-weight: 600; line-height: 1.3; color: #1d2327; }
+.fatp-wrap .fatp-hero-sub { margin: 4px 0 0; font-size: 14px; color: #50575e; }
+.fatp-wrap .nav-tab-wrapper { margin: 0 0 20px; padding: 0 12px; background: #fff; border: 1px solid #dcdcde; }
+.fatp-wrap .nav-tab { margin: 0 4px 0 0; border: 0; border-bottom: 3px solid transparent; background: transparent; }
+.fatp-wrap .nav-tab-active, .fatp-wrap .nav-tab-active:hover { border-bottom-color: #2271b1; background: transparent; color: #1d2327; }
+.fatp-wrap .fatp-badge { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; line-height: 1.6; background: #f0f0f1; color: #50575e; }
+.fatp-wrap .fatp-badge-ok { background: #edfaef; color: #00a32a; }
+.fatp-wrap .fatp-badge-warn { background: #fcf9e8; color: #996800; }
+.fatp-wrap .fatp-badge-error { background: #fcf0f1; color: #d63638; }
+.fatp-wrap .fatp-card { box-sizing: border-box; max-width: 900px; margin: 0 0 16px; padding: 4px 24px 16px; background: #fff; border: 1px solid #dcdcde; }
+.fatp-wrap .fatp-card h2 { margin: 0; padding: 16px 0 8px; font-size: 16px; color: #1d2327; }
+.fatp-wrap .fatp-card .form-table { margin-top: 0; }
+.fatp-wrap .fatp-card .form-table th { width: 200px; padding-left: 0; }
+.fatp-wrap .fatp-card-pro { background: #f0f6fc; border-color: #2271b1; }
+.fatp-wrap .fatp-lock { color: #50575e; font-weight: 600; }
+.fatp-wrap .fatp-lock .dashicons { color: #dba617; }
+.fatp-wrap .fatp-hint { color: #50575e; font-style: italic; }
+.fatp-wrap .fatp-steps { margin: 0; padding: 0; list-style: none; }
+.fatp-wrap .fatp-steps li { margin-bottom: .8em; }
+.fatp-wrap .fatp-step-done { color: #00a32a; }
+.fatp-wrap .fatp-step-todo, .fatp-wrap .fatp-step-next { color: #a7aaad; }
+.fatp-wrap .fatp-step-error { color: #d63638; }
+.fatp-wrap .fatp-url-field { max-width: 36em; }
+.fatp-wrap .fatp-inline-form { display: inline-block; margin: 1em 1em 0 0; }
+.fatp-wrap .fatp-list { margin-left: 1.5em; list-style: disc; }
+.fatp-wrap .fatp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.fatp-wrap .fatp-grid-item { padding: 12px 16px; background: #f0f6fc; border-radius: 4px; }
+.fatp-wrap .fatp-grid-item .dashicons { width: 28px; height: 28px; font-size: 28px; color: #2271b1; }
+.fatp-wrap .fatp-grid-item h3 { margin: 8px 0 4px; font-size: 14px; }
+.fatp-wrap .fatp-grid-item p { margin: 0; color: #50575e; }
+.fatp-wrap .fatp-guide-steps li { margin-bottom: .8em; }
+.fatp-wrap details { padding: 8px 0; border-bottom: 1px solid #dcdcde; }
+.fatp-wrap summary { cursor: pointer; font-weight: 600; }
+.fatp-wrap details p { margin: 8px 0 0; }
+@media (max-width: 782px) { .fatp-wrap .fatp-grid { grid-template-columns: 1fr; } }
