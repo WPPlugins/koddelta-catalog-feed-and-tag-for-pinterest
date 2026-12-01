@@ -1,14 +1,14 @@
-=== Koddelta Catalog Feed and Tag for Pinterest ===
+=== Koddelta Catalog Feed and Tag for Pinterest and WooCommerce ===
 Contributors: koddelta
 Tags: pinterest, woocommerce, product feed, pinterest pixel, pinterest shopping
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.4
+Stable tag: 0.2.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Pinterest product catalog feed and Pinterest Tag (pixel) for WooCommerce. No "Connect to Pinterest" login to fail: paste your Tag ID, add the feed URL, done.
+WooCommerce Pinterest catalog feed and Pinterest Tag. No "Connect to Pinterest" login to fail: paste your Tag ID, add the feed URL.
 
 == Description ==
 
@@ -135,6 +135,10 @@ Yes. The status page has a button that creates a new address and deletes the old
 4. Settings with Pro active.
 
 == Changelog ==
+
+= 0.2.5 =
+* Settings page: one-line, dismissible link to the author's other plugins (shown only on this plugin's own settings page).
+* Readme: clearer first paragraph, FAQ for common Pinterest plugin connection and Tag problems.
 
 = 0.2.4 =
 * WordPress.org package: Freemius setup is now always built as the free edition (is_premium false), with no Pro code.

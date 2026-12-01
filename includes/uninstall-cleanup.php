@@ -29,6 +29,8 @@ function fatp_uninstall_run() {
 	foreach ( array( 'fatp_settings', 'fatp_feed_status', 'fatp_capi_log', 'fatp_capi_buffer', 'fatp_feed_progress', 'fatp_tag_last' ) as $option ) {
 		delete_option( $option );
 	}
+	delete_metadata( 'user', 0, 'fatp_promo_dismissed', '', true );
+	delete_metadata( 'user', 0, 'fatp_setup_dismissed', '', true );
 	delete_transient( 'fatp_feed_lock' );
 	delete_transient( 'fatp_feed_progress' );
 

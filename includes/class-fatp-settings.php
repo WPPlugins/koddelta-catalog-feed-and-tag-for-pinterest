@@ -227,6 +227,9 @@ class FATP_Settings {
 		} else {
 			self::render_settings();
 		}
+		if ( class_exists( 'FATP_Promo' ) ) {
+			FATP_Promo::render();
+		}
 		echo '</div>';
 		FATP_Diagnostics::copy_script();
 	}

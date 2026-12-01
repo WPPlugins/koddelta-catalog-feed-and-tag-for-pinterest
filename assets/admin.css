@@ -35,3 +35,4 @@
 .fatp-wrap summary { cursor: pointer; font-weight: 600; }
 .fatp-wrap details p { margin: 8px 0 0; }
 @media (max-width: 782px) { .fatp-wrap .fatp-grid { grid-template-columns: 1fr; } }
+.fatp-wrap .fatp-promo{margin:16px 0 0;color:#646970;font-size:12px}

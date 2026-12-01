@@ -9,7 +9,54 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Domain: koddelta-catalog-feed-and-tag-for-pinterest\n"
 
-#: includes/class-fatp-diagnostics.php:20 includes/class-fatp-diagnostics.php:21 includes/class-fatp-diagnostics.php:104
+#: includes/class-fatp-promo.php:34
+msgid "Other free Koddelta plugins for WooCommerce:"
+msgstr ""
+
+#: includes/class-fatp-promo.php:35
+msgid "see them on WordPress.org"
+msgstr ""
+
+#: includes/class-fatp-promo.php:36
+msgid "Hide this"
+msgstr ""
+
+#: includes/class-fatp-promo.php:51
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-fatp-admin-ui.php:55 includes/class-fatp-settings.php:87
+msgid "Koddelta Catalog Feed and Tag for Pinterest"
+msgstr ""
+
+#: includes/class-fatp-admin-ui.php:57 includes/class-fatp-settings.php:244
+msgid "Getting started"
+msgstr ""
+
+#: includes/class-fatp-admin-ui.php:58
+#: koddelta-catalog-feed-and-tag-for-pinterest.php:115
+msgid "Settings"
+msgstr ""
+
+#: includes/class-fatp-admin-ui.php:59
+msgid "Status"
+msgstr ""
+
+#: includes/class-fatp-admin-ui.php:63
+msgid "Put your WooCommerce products on Pinterest and see what they sell."
+msgstr ""
+
+#: includes/class-fatp-admin-ui.php:65 includes/class-fatp-settings.php:324
+#: includes/class-fatp-guide.php:94
+msgid "Pro"
+msgstr ""
+
+#: includes/class-fatp-admin-ui.php:65 includes/class-fatp-guide.php:94
+msgid "Free"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:20
+#: includes/class-fatp-diagnostics.php:21
 msgid "Feed & Tag Status"
 msgstr ""
 
@@ -37,162 +84,579 @@ msgstr ""
 msgid "No variations"
 msgstr ""
 
+#: includes/class-fatp-diagnostics.php:37
+msgid "Excluded category"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:45
+msgid "Title is longer than 500 characters and was cut. Shorten it."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:46
+msgid "No description. Add one so Pinterest can match searches."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:47
+msgid "Product or image link is not https. Pinterest may reject it."
+msgstr ""
+
 #: includes/class-fatp-diagnostics.php:48
-msgid "Feed"
+msgid "Image is smaller than 600px. Pinterest shows larger images better."
 msgstr ""
 
-#: includes/class-fatp-diagnostics.php:52
-msgid "Not generated yet."
+#: includes/class-fatp-diagnostics.php:49
+msgid "No brand. Set the brand attribute slug in the settings."
 msgstr ""
 
-#: includes/class-fatp-diagnostics.php:53
-msgid "Last run"
+#: includes/class-fatp-diagnostics.php:72
+msgid "The feed is empty. Pinterest will reject it."
 msgstr ""
 
-#: includes/class-fatp-diagnostics.php:54
-msgid "Products in feed"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:55
-msgid "Feed URL"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:55
-msgid "Copy"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:57
-msgid "Not set"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:58
-msgid "Set (ID %s)"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:59
-msgid "Pinterest Tag"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:62
-msgid "Skipped products"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:64
-msgid "None."
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:66
-msgid "Reason"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:66
-msgid "Count"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:73 includes/class-fatp-settings.php:127 includes/class-fatp-settings.php:131
-msgid "Conversions API"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:75 includes/class-fatp-settings.php:131
-msgid "Available in Pro."
+#: includes/class-fatp-diagnostics.php:74
+msgid "The feed file is missing or unreadable. Generate it again."
 msgstr ""
 
 #: includes/class-fatp-diagnostics.php:77
-msgid "No responses yet."
+msgid "The feed has not been updated for 2 days. Check that WP-Cron runs."
 msgstr ""
 
-#: includes/class-fatp-diagnostics.php:79
-msgid "Time"
+#: includes/class-fatp-diagnostics.php:80
+msgid "More than half of your products are left out of the feed. See the list below."
 msgstr ""
 
-#: includes/class-fatp-diagnostics.php:79
-msgid "Order"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:79
-msgid "HTTP"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:79
-msgid "Attempt"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:79
-msgid "Response"
-msgstr ""
-
-#: includes/class-fatp-diagnostics.php:107
-msgid "Generate now"
+#: includes/class-fatp-diagnostics.php:98
+msgid "Feed is healthy"
 msgstr ""
 
 #: includes/class-fatp-diagnostics.php:108
+#: includes/class-fatp-diagnostics.php:138 includes/class-fatp-guide.php:87
+msgid "Pinterest Tag"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:109
+msgid "Tag ID"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:109
+#: includes/class-fatp-diagnostics.php:136
+msgid "Not set"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:110
+msgid "Consent mode"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:110
+msgid "WP Consent API found. The Tag waits for marketing consent."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:110
+msgid "No consent plugin found. The Tag loads for every visitor."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:113
+msgid "never"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:113
+msgid "Place a test order to check that conversions are sent."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:114
+msgid "Last checkout event"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:115
+msgid "Check the Tag"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:115
+msgid "Pinterest Tag Helper extension"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:127
+msgid "Feed"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:131
+msgid "Not generated yet."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:132
+msgid "Last run"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:133
+msgid "Products in feed"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:134
+msgid "Feed URL"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:134 includes/class-fatp-settings.php:334
+msgid "Copy"
+msgstr ""
+
+#. translators: %s: Tag ID
+#: includes/class-fatp-diagnostics.php:137
+#, php-format
+msgid "Set (ID %s)"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:141
+msgid "Skipped products"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:143
+msgid "None."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:145
+#: includes/class-fatp-diagnostics.php:201
+msgid "Reason"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:145
+#: includes/class-fatp-diagnostics.php:172
+msgid "Count"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:162
+msgid "Products to fix"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:165
+msgid "Left out of the feed"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:169
+msgid "Will be accepted, but could do better"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:172
+msgid "Issue"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:184 includes/class-fatp-settings.php:314
+#: includes/class-fatp-settings.php:321 includes/class-fatp-settings.php:323
+msgid "Conversions API"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:188
+msgid "No responses yet."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:190
+msgid "Time"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:190
+msgid "Order"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:190
+msgid "HTTP"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:190
+msgid "Attempt"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:190
+msgid "Response"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:201
+msgid "Product"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:203
+msgid "Edit"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:263
+msgid "Feed generation started. Refresh in a minute."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:264
+msgid "New feed URL created. Update it in Pinterest."
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:271
+msgid "Generate now"
+msgstr ""
+
+#: includes/class-fatp-diagnostics.php:272
 msgid "Generate new feed URL"
 msgstr ""
 
-#: includes/class-fatp-diagnostics.php:123
+#: includes/class-fatp-diagnostics.php:295
 msgid "Not allowed."
 msgstr ""
 
-#: includes/class-fatp-settings.php:20 includes/class-fatp-settings.php:111
-msgid "Koddelta Catalog Feed and Tag for Pinterest"
+#: includes/class-fatp-settings.php:70
+msgid "Koddelta Catalog Feed and Tag for Pinterest is active."
 msgstr ""
 
-#: includes/class-fatp-settings.php:21
+#: includes/class-fatp-settings.php:70
+msgid "Set it up in 2 minutes →"
+msgstr ""
+
+#: includes/class-fatp-settings.php:70
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-fatp-settings.php:88
 msgid "Feed & Tag"
 msgstr ""
 
-#: includes/class-fatp-settings.php:116
+#: includes/class-fatp-settings.php:193
+msgid "Send purchases server-side so ad blockers and iOS don't hide your sales."
+msgstr ""
+
+#: includes/class-fatp-settings.php:195 includes/class-fatp-settings.php:198
+#: includes/class-fatp-guide.php:76 includes/class-fatp-guide.php:79
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: includes/class-fatp-settings.php:243 includes/class-fatp-guide.php:54
+msgid "Go to Settings"
+msgstr ""
+
+#: includes/class-fatp-settings.php:268
+msgid "1. Get your Tag ID."
+msgstr ""
+
+#: includes/class-fatp-settings.php:268
+msgid "In your Pinterest Business account open Ads > Conversions, copy the Tag ID and paste it below."
+msgstr ""
+
+#: includes/class-fatp-settings.php:268 includes/class-fatp-guide.php:45
+msgid "Open Pinterest Ads"
+msgstr ""
+
+#: includes/class-fatp-settings.php:272
+msgid "2. Claim your website."
+msgstr ""
+
+#: includes/class-fatp-settings.php:272
+msgid "Paste the HTML tag or code from Pinterest below, so Pinterest accepts your catalog."
+msgstr ""
+
+#: includes/class-fatp-settings.php:272
+msgid "Open Pinterest claim page"
+msgstr ""
+
+#: includes/class-fatp-settings.php:276
+msgid "3. Generate the feed."
+msgstr ""
+
+#: includes/class-fatp-settings.php:276
+msgid "Tick \"Generate the feed file\" below and save."
+msgstr ""
+
+#: includes/class-fatp-settings.php:279
+msgid "4. Add the feed to Pinterest."
+msgstr ""
+
+#: includes/class-fatp-settings.php:279
+msgid "Copy the feed URL and add it under Catalogs > Data sources."
+msgstr ""
+
+#: includes/class-fatp-settings.php:279 includes/class-fatp-guide.php:48
+msgid "Open Pinterest Catalogs"
+msgstr ""
+
+#: includes/class-fatp-settings.php:284
+msgid "Setup checklist"
+msgstr ""
+
+#: includes/class-fatp-settings.php:289
 msgid "Pinterest Tag ID"
 msgstr ""
 
-#: includes/class-fatp-settings.php:117
-msgid "Catalog feed"
+#: includes/class-fatp-settings.php:289
+msgid "Numbers only. Find it in Pinterest Ads > Conversions > Tag manager."
 msgstr ""
 
-#: includes/class-fatp-settings.php:117
+#: includes/class-fatp-settings.php:290
+msgid "Website claim"
+msgstr ""
+
+#: includes/class-fatp-settings.php:290
+msgid "Paste the HTML tag or code from Pinterest > Settings > Claimed accounts > Websites."
+msgstr ""
+
+#: includes/class-fatp-settings.php:291
+msgid "Pinterest connection"
+msgstr ""
+
+#: includes/class-fatp-settings.php:293
 msgid "Generate the feed file"
 msgstr ""
 
-#: includes/class-fatp-settings.php:120
+#: includes/class-fatp-settings.php:297
+msgid "No feed yet. Tick the box and save to create it."
+msgstr ""
+
+#: includes/class-fatp-settings.php:300
+msgid "Catalog feed"
+msgstr ""
+
+#: includes/class-fatp-settings.php:302
 msgid "Refresh"
 msgstr ""
 
-#: includes/class-fatp-settings.php:121
+#: includes/class-fatp-settings.php:303
 msgid "Daily"
 msgstr ""
 
-#: includes/class-fatp-settings.php:121
+#: includes/class-fatp-settings.php:303
 msgid "Hourly"
 msgstr ""
 
-#: includes/class-fatp-settings.php:123
+#: includes/class-fatp-settings.php:305
 msgid "Out-of-stock products"
 msgstr ""
 
-#: includes/class-fatp-settings.php:123
+#: includes/class-fatp-settings.php:305
 msgid "Include in feed"
 msgstr ""
 
-#: includes/class-fatp-settings.php:124
+#: includes/class-fatp-settings.php:306
 msgid "Brand attribute slug"
 msgstr ""
 
-#: includes/class-fatp-settings.php:127
+#: includes/class-fatp-settings.php:306
+msgid "Optional. Product attribute used as brand, e.g. pa_brand."
+msgstr ""
+
+#: includes/class-fatp-settings.php:307
+msgid "Product catalog"
+msgstr ""
+
+#: includes/class-fatp-settings.php:309
+msgid "Rich Pins"
+msgstr ""
+
+#: includes/class-fatp-settings.php:309
+msgid "Add product details to product pages"
+msgstr ""
+
+#: includes/class-fatp-settings.php:309
+msgid "Adds price and stock to Pins saved from your product pages."
+msgstr ""
+
+#: includes/class-fatp-settings.php:310
+msgid "Save button"
+msgstr ""
+
+#: includes/class-fatp-settings.php:310
+msgid "Show the Pinterest Save button"
+msgstr ""
+
+#: includes/class-fatp-settings.php:310
+msgid "Shows Pinterest's Save button when visitors hover product images. Loads a script from Pinterest."
+msgstr ""
+
+#: includes/class-fatp-settings.php:311
+msgid "On your product pages"
+msgstr ""
+
+#: includes/class-fatp-settings.php:314
 msgid "Send server-side events"
 msgstr ""
 
-#: includes/class-fatp-settings.php:128
+#: includes/class-fatp-settings.php:315
 msgid "Ad account ID"
 msgstr ""
 
-#: includes/class-fatp-settings.php:129
+#: includes/class-fatp-settings.php:316
 msgid "Conversion token"
 msgstr ""
 
-#: includes/class-fatp-settings.php:129
+#: includes/class-fatp-settings.php:316
 msgid "Leave empty to keep the saved token."
 msgstr ""
 
-#: koddelta-catalog-feed-and-tag-for-pinterest.php:59
+#: includes/class-fatp-settings.php:323
+msgid "Available in Pro"
+msgstr ""
+
+#: includes/class-fatp-settings.php:323
+msgid "Exclude categories from the feed"
+msgstr ""
+
+#: includes/class-fatp-settings.php:323
+msgid "Campaign labels: on sale / product tag"
+msgstr ""
+
+#: includes/class-fatp-settings.php:329
+msgid "View feed status and skipped products →"
+msgstr ""
+
+#: includes/class-fatp-pro__premium_only.php:106
+msgid "Products in the ticked categories are left out of the feed."
+msgstr ""
+
+#: includes/class-fatp-pro__premium_only.php:107
+#: includes/class-fatp-guide.php:91
+msgid "Exclude categories"
+msgstr ""
+
+#: includes/class-fatp-guide.php:15
+msgid "Koddelta Catalog Feed and Tag for Pinterest turns your WooCommerce catalog into a Pinterest product feed that refreshes on its own, and installs the Pinterest Tag so you can see which Pins and ads lead to sales. No code, no spreadsheets."
+msgstr ""
+
+#: includes/class-fatp-guide.php:16
+msgid "What it does"
+msgstr ""
+
+#: includes/class-fatp-guide.php:21
+msgid "Show your products on Pinterest"
+msgstr ""
+
+#: includes/class-fatp-guide.php:21
+msgid "Put your products in a Pinterest catalog and get Shopping Pins."
+msgstr ""
+
+#: includes/class-fatp-guide.php:22
+msgid "Measure what sells"
+msgstr ""
+
+#: includes/class-fatp-guide.php:22
+msgid "The Tag shows which sales came from Pinterest."
+msgstr ""
+
+#: includes/class-fatp-guide.php:23
+msgid "Stay out of trouble"
+msgstr ""
+
+#: includes/class-fatp-guide.php:23
+msgid "See products Pinterest would reject on the Status page, before you upload them."
+msgstr ""
+
+#: includes/class-fatp-guide.php:29
+msgid "Who it's for"
+msgstr ""
+
+#: includes/class-fatp-guide.php:34
+msgid "Done"
+msgstr ""
+
+#: includes/class-fatp-guide.php:34
+msgid "To do"
+msgstr ""
+
+#: includes/class-fatp-guide.php:45
+msgid "Copy your Tag ID from Pinterest Ads > Conversions."
+msgstr ""
+
+#: includes/class-fatp-guide.php:46
+msgid "Claim your website on Pinterest."
+msgstr ""
+
+#: includes/class-fatp-guide.php:46
+msgid "Open the claim page"
+msgstr ""
+
+#: includes/class-fatp-guide.php:47
+msgid "On the Settings tab, tick \"Generate the feed file\" and save."
+msgstr ""
+
+#: includes/class-fatp-guide.php:48
+msgid "Add the feed address under Catalogs > Data sources."
+msgstr ""
+
+#: includes/class-fatp-guide.php:55
+msgid "Set it up in 4 steps"
+msgstr ""
+
+#: includes/class-fatp-guide.php:60
+msgid "How long until products appear on Pinterest?"
+msgstr ""
+
+#: includes/class-fatp-guide.php:60
+msgid "Usually within a day after Pinterest first processes your feed. The Status page shows when the feed is ready."
+msgstr ""
+
+#: includes/class-fatp-guide.php:61
+msgid "Why was a product left out?"
+msgstr ""
+
+#: includes/class-fatp-guide.php:61
+msgid "Status > Products to fix lists the reason and what to do: no image, no price, not https, and so on."
+msgstr ""
+
+#: includes/class-fatp-guide.php:62
+msgid "Does the Tag work with cookie banners?"
+msgstr ""
+
+#: includes/class-fatp-guide.php:62
+msgid "Yes. It works with the WP Consent API: the Tag does not load until the visitor gives consent."
+msgstr ""
+
+#: includes/class-fatp-guide.php:63
+msgid "Do I need Pro?"
+msgstr ""
+
+#: includes/class-fatp-guide.php:63
+msgid "No. The feed, the Tag and Rich Pins are free. Pro adds the server-side Conversions API, which ad blockers and iOS limits don't affect, and campaign labels."
+msgstr ""
+
+#: includes/class-fatp-guide.php:69
+msgid "Common questions"
+msgstr ""
+
+#: includes/class-fatp-guide.php:86
+msgid "Product feed & auto refresh"
+msgstr ""
+
+#: includes/class-fatp-guide.php:88
+msgid "Rich Pins & Save button"
+msgstr ""
+
+#: includes/class-fatp-guide.php:89
+msgid "Feed status & product fixes"
+msgstr ""
+
+#: includes/class-fatp-guide.php:90
+msgid "Conversions API (server-side)"
+msgstr ""
+
+#: includes/class-fatp-guide.php:92
+msgid "Campaign labels (on sale / product tag)"
+msgstr ""
+
+#: includes/class-fatp-guide.php:94
+msgid "Feature"
+msgstr ""
+
+#: includes/class-fatp-guide.php:100
+msgid "You are on Pro. Thank you."
+msgstr ""
+
+#: includes/class-fatp-guide.php:102
+msgid "Free covers everything you need to start."
+msgstr ""
+
+#: includes/class-fatp-guide.php:104
+msgid "Free vs Pro"
+msgstr ""
+
+#: includes/class-fatp-guide.php:108
+msgid "Stuck? Ask in the support forum."
+msgstr ""
+
+#: includes/class-fatp-guide.php:108
+msgid "Open the support forum"
+msgstr ""
+
+#: includes/class-fatp-guide.php:109
+msgid "Need help?"
+msgstr ""
+
+#: koddelta-catalog-feed-and-tag-for-pinterest.php:171
 msgid "Koddelta Catalog Feed and Tag for Pinterest requires WooCommerce to be active."
 msgstr ""

@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Koddelta Catalog Feed and Tag for Pinterest
  * Description:       Lightweight Pinterest catalog feed (CSV) and Pinterest Tag for WooCommerce. No OAuth: paste your Tag ID.
- * Version:           0.2.4
+ * Version:           0.2.5
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * WC requires at least: 8.0
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FATP_VERSION', '0.2.4' );
+define( 'FATP_VERSION', '0.2.5' );
 define( 'FATP_FILE', __FILE__ );
 define( 'FATP_DIR', plugin_dir_path( __FILE__ ) );
 define( 'FATP_URL', plugin_dir_url( __FILE__ ) );
@@ -128,6 +128,8 @@ function fatp_boot() {
 	require_once FATP_DIR . 'includes/class-fatp-admin-ui.php';
 	require_once FATP_DIR . 'includes/class-fatp-settings.php';
 	require_once FATP_DIR . 'includes/class-fatp-guide.php';
+	require_once FATP_DIR . 'includes/class-fatp-promo.php';
+	FATP_Promo::init();
 	require_once FATP_DIR . 'includes/class-fatp-feed-row.php';
 	require_once FATP_DIR . 'includes/class-fatp-feed-writer.php';
 	require_once FATP_DIR . 'includes/class-fatp-feed-scheduler.php';
